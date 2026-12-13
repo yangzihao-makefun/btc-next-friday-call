@@ -4,6 +4,8 @@ import os
 # Spot reclaimed 48k while futures stayed net short, so the
 # fuel for the next leg is covering, not fresh chasing.
 # Revision: one exact number, one concrete reason.
+# Thin offers above, crowded shorts below: that is the setup.
+# Friday will grade the number; the reason is the trade.
 LINE = (
     "Bitcoin next Friday: $49,850 \u2014 after reclaiming $48k with "
     "futures still net short, the next move is short covering "
