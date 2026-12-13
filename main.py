@@ -1,9 +1,14 @@
 import os
 
-# One number, one reason: $49,850 next Friday.
-# Short covering above $48k into thin year-end offers.
-# Revised: net-short futures plus thin offers, one exact number.
-LINE = 'Bitcoin next Friday: $49,850 — after reclaiming $48k with futures still net short, the next move is short covering into thin year-end offers, not fresh chasing.'
+# Bitcoin entry: one exact number for next Friday, one reason.
+# Spot reclaimed 48k while futures stayed net short, so the
+# fuel for the next leg is covering, not fresh chasing.
+# Revision: one exact number, one concrete reason.
+LINE = (
+    "Bitcoin next Friday: $49,850 \u2014 after reclaiming $48k with "
+    "futures still net short, the next move is short covering "
+    "into thin year-end offers, not fresh chasing."
+)
 
 
 def main():
